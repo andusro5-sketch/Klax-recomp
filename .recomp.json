@@ -1,0 +1,30 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Klax",
+  "system": "Commodore 64",
+  "type": "recomp",
+  "status": "released",
+  "targets": [
+    "Windows",
+    "Linux",
+    "Steam Deck"
+  ],
+  "approach": "Cycle-exact C64 runtime with native loading hooks and optional static recompilation from the player's own game data; public releases use the C64 core.",
+  "original": {
+    "revision": "Domark / Tengen 1990 cassette, version 1.03",
+    "sha1": "c5724a9c3d826fe05b4960b16e2e1a2212a35483"
+  },
+  "maintainers": [
+    {
+      "name": "andusro5-sketch",
+      "link": "https://github.com/andusro5-sketch"
+    }
+  ],
+  "launchers": [
+    {
+      "path": "recomplauncher.json",
+      "in": "repo"
+    }
+  ],
+  "notes": "Requires the original C64 cassette as one .tap file. The listed checksum is a known-good recording; other recordings of the same cassette may work. Recompiler checks cover the title, play from all three starting waves, game over, score entry and pause. Modern controls and saved high scores."
+}
